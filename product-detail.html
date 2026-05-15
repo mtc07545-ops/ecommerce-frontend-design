@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details - Chuhan Enterprises</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Banner -->
+    <div class="top-banner">
+        <div class="banner-content">
+            <div class="banner-item">
+                <i class="fas fa-shipping-fast"></i>
+                <span>Free Shipping Everywhere! Express delivery on all orders over $50</span>
+            </div>
+            <div class="banner-item">
+                <span>Black Friday Clearance - Up to 80% promo for all products!</span>
+                <a href="#" class="shop-now-btn-small">Shop Now</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="header-top">
+            <div class="container">
+                <div class="header-top-left">
+                    <div class="contact-info">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>Store Location: Anywhere</span>
+                    </div>
+                    <div class="contact-info">
+                        <i class="fas fa-phone"></i>
+                        <span>+1-202-555-0147</span>
+                    </div>
+                </div>
+                <div class="header-top-right">
+                    <div class="language-selector">
+                        <img src="https://flagcdn.com/w20/us.png" alt="USD">
+                        <span>USD</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="language-selector">
+                        <img src="https://flagcdn.com/w20/gb.png" alt="English">
+                        <span>English</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="header-main">
+            <div class="container">
+                <div class="logo">
+                    <h1>Chuhan Enterprises</h1>
+                </div>
+                <div class="search-bar">
+                    <input type="text" placeholder="Search Products..." id="searchInput">
+                    <button class="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-actions">
+                    <div class="header-action">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="action-info">
+                            <span class="action-label">Cart</span>
+                            <span class="action-value">0 Items</span>
+                        </div>
+                        <span class="cart-badge">0</span>
+                    </div>
+                    <div class="header-action">
+                        <i class="fas fa-user"></i>
+                        <div class="action-info">
+                            <span class="action-label">Sign In</span>
+                            <span class="action-value">Account</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <nav class="main-nav">
+            <div class="container">
+                <ul class="nav-menu">
+                    <li class="nav-item dropdown">
+                        <a href="#" class="nav-link">
+                            <i class="fas fa-bars"></i>
+                            All Categories
+                            <i class="fas fa-chevron-down"></i>
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#">Smartphones</a></li>
+                            <li><a href="#">Laptops</a></li>
+                            <li><a href="#">Cameras</a></li>
+                            <li><a href="#">Headphones</a></li>
+                            <li><a href="#">Smart Watches</a></li>
+                            <li><a href="#">Drones</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Blog</a></li>
+                    <li class="nav-item"><a href="#" class="nav-link">Special</a></li>
+                    <li class="nav-item nav-right"><a href="#" class="nav-link">Latest Deals</a></li>
+                    <li class="nav-item nav-right"><a href="#" class="nav-link">New Arrivals</a></li>
+                    <li class="nav-item nav-right"><a href="#" class="nav-link">Best Sellers</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <a href="index.html">Home</a>
+            <i class="fas fa-chevron-right"></i>
+            <a href="products.html">Products</a>
+            <i class="fas fa-chevron-right"></i>
+            <span>iPhone 13 Pro Max</span>
+        </div>
+    </div>
+
+    <!-- Product Detail Section -->
+    <section class="product-detail">
+        <div class="container">
+            <div class="product-detail-container">
+                <div class="product-gallery">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&h=600&fit=crop" alt="iPhone 13" id="mainImage">
+                        <div class="image-badges">
+                            <span class="badge-hot">HOT</span>
+                            <span class="badge-discount">-15%</span>
+                        </div>
+                    </div>
+                    <div class="thumbnail-images">
+                        <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=100&h=100&fit=crop" alt="Thumbnail 1" class="thumbnail active" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1510557880182-3d4d3cba35a5?w=100&h=100&fit=crop" alt="Thumbnail 2" class="thumbnail" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1523206489230-c012c64b2b48?w=100&h=100&fit=crop" alt="Thumbnail 3" class="thumbnail" onclick="changeImage(this)">
+                        <img src="https://images.unsplash.com/photo-1556656793-08538906a9f8?w=100&h=100&fit=crop" alt="Thumbnail 4" class="thumbnail" onclick="changeImage(this)">
+                    </div>
+                </div>
+
+                <div class="product-details-info">
+                    <h1 class="product-title">iPhone 13 Pro Max High Quality Voice Buy Now! From Apple Store</h1>
+                    <div class="product-meta">
+                        <div class="product-rating-detail">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <span class="rating-count">(492 Reviews)</span>
+                        </div>
+                        <div class="product-sku">
+                            <span>SKU: <strong>APL-IP13PM-128</strong></span>
+                        </div>
+                        <div class="product-stock in-stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>In Stock</span>
+                        </div>
+                    </div>
+
+                    <div class="product-price-detail">
+                        <span class="current-price-detail">$999.00</span>
+                        <span class="old-price-detail">$1,199.00</span>
+                        <span class="save-amount">Save $200</span>
+                    </div>
+
+                    <div class="product-description">
+                        <p>Experience the power of the iPhone 13 Pro Max with its stunning Super Retina XDR display, advanced camera system, and A15 Bionic chip. Capture professional-quality photos and videos, enjoy all-day battery life, and explore endless possibilities with iOS.</p>
+                    </div>
+
+                    <div class="product-options">
+                        <div class="option-group">
+                            <label>Storage:</label>
+                            <div class="option-buttons">
+                                <button class="option-btn active" onclick="selectOption(this)">128GB</button>
+                                <button class="option-btn" onclick="selectOption(this)">256GB</button>
+                                <button class="option-btn" onclick="selectOption(this)">512GB</button>
+                                <button class="option-btn" onclick="selectOption(this)">1TB</button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>Color:</label>
+                            <div class="color-options">
+                                <button class="color-btn active" style="background: #1d1d1f;" onclick="selectOption(this)" title="Graphite"></button>
+                                <button class="color-btn" style="background: #f5f5f0;" onclick="selectOption(this)" title="Silver"></button>
+                                <button class="color-btn" style="background: #fae7d4;" onclick="selectOption(this)" title="Gold"></button>
+                                <button class="color-btn" style="background: #a7c1d9;" onclick="selectOption(this)" title="Sierra Blue"></button>
+                            </div>
+                        </div>
+
+                        <div class="option-group">
+                            <label>Quantity:</label>
+                            <div class="quantity-selector">
+                                <button class="qty-btn" onclick="decreaseQty()"><i class="fas fa-minus"></i></button>
+                                <input type="number" id="quantity" value="1" min="1" max="10" readonly>
+                                <button class="qty-btn" onclick="increaseQty()"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-actions">
+                        <button class="btn-add-to-cart"><i class="fas fa-shopping-cart"></i> Add to Cart</button>
+                        <button class="btn-buy-now-detail">Buy Now</button>
+                        <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                    </div>
+
+                    <div class="product-features">
+                        <div class="feature-item">
+                            <i class="fas fa-truck"></i>
+                            <div>
+                                <strong>Free Delivery</strong>
+                                <p>On orders over $50</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <strong>1 Year Warranty</strong>
+                                <p>Full manufacturer warranty</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-undo"></i>
+                            <div>
+                                <strong>30 Days Return</strong>
+                                <p>Money back guarantee</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-headset"></i>
+                            <div>
+                                <strong>24/7 Support</strong>
+                                <p>Dedicated customer service</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product Tabs -->
+            <div class="product-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="openTab(event, 'description')">Description</button>
+                    <button class="tab-btn" onclick="openTab(event, 'specifications')">Specifications</button>
+                    <button class="tab-btn" onclick="openTab(event, 'reviews')">Reviews (492)</button>
+                </div>
+
+                <div id="description" class="tab-content active">
+                    <h3>Product Description</h3>
+                    <p>The iPhone 13 Pro Max is the ultimate iPhone experience. With its 6.7-inch Super Retina XDR display with ProMotion, you'll enjoy incredibly smooth scrolling and responsiveness. The advanced triple-camera system lets you capture stunning photos and videos in any lighting condition.</p>
+                    <h4>Key Features:</h4>
+                    <ul>
+                        <li>6.7-inch Super Retina XDR display with ProMotion for a faster, more responsive feel</li>
+                        <li>Cinematic mode adds shallow depth of field and shifts focus automatically in your videos</li>
+                        <li>Pro camera system with new 12MP Telephoto, Wide, and Ultra Wide cameras</li>
+                        <li>LiDAR Scanner for Night mode portraits, faster autofocus in low light, and next-level AR</li>
+                        <li>A15 Bionic chip for lightning-fast performance</li>
+                        <li>Up to 28 hours of video playback</li>
+                        <li>Durable design with Ceramic Shield and surgical-grade stainless steel</li>
+                        <li>Industry-leading IP68 water resistance</li>
+                        <li>5G capable for superfast downloads and high-quality streaming</li>
+                    </ul>
+                </div>
+
+                <div id="specifications" class="tab-content">
+                    <h3>Technical Specifications</h3>
+                    <table class="specs-table">
+                        <tr>
+                            <td><strong>Display</strong></td>
+                            <td>6.7-inch Super Retina XDR display, 2778 x 1284 pixels, ProMotion 120Hz</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Processor</strong></td>
+                            <td>A15 Bionic chip with 6-core CPU, 5-core GPU, 16-core Neural Engine</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Camera</strong></td>
+                            <td>Triple 12MP camera system (Telephoto, Wide, Ultra Wide)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Front Camera</strong></td>
+                            <td>12MP TrueDepth camera with Night mode</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Storage Options</strong></td>
+                            <td>128GB, 256GB, 512GB, 1TB</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Battery</strong></td>
+                            <td>Up to 28 hours video playback</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Connectivity</strong></td>
+                            <td>5G, Wi-Fi 6, Bluetooth 5.0</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Operating System</strong></td>
+                            <td>iOS 15 (upgradable)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Dimensions</strong></td>
+                            <td>160.8 x 78.1 x 7.65 mm</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Weight</strong></td>
+                            <td>238 grams</td>
+                        </tr>
+                    </table>
+                </div>
+
+                <div id="reviews" class="tab-content">
+                    <h3>Customer Reviews</h3>
+                    <div class="reviews-summary">
+                        <div class="rating-overview">
+                            <div class="average-rating">
+                                <span class="rating-number">4.5</span>
+                                <div class="stars-large">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <p>Based on 492 reviews</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="review-list">
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <strong>John Smith</strong>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">May 10, 2026</span>
+                            </div>
+                            <h4>Amazing phone with incredible camera!</h4>
+                            <p>The iPhone 13 Pro Max exceeded all my expectations. The camera quality is outstanding, especially in low light. The battery life easily gets me through a full day of heavy use. Highly recommend!</p>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <strong>Sarah Johnson</strong>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">May 8, 2026</span>
+                            </div>
+                            <h4>Great upgrade from my old phone</h4>
+                            <p>Love the ProMotion display - everything feels so smooth. The only downside is the weight, but you get used to it. Overall, a fantastic device!</p>
+                        </div>
+
+                        <div class="review-item">
+                            <div class="review-header">
+                                <div class="reviewer-info">
+                                    <strong>Michael Chen</strong>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <span class="review-date">May 5, 2026</span>
+                            </div>
+                            <h4>Best iPhone yet!</h4>
+                            <p>The performance is incredible. Gaming, video editing, multitasking - everything runs perfectly. The cinematic mode for videos is a game-changer. Worth every penny!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <div class="related-products">
+                <h2>Related Products</h2>
+                <div class="products-grid">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1546435770-a3e426bf472b?w=400&h=400&fit=crop" alt="Headphones">
+                            <div class="product-overlay">
+                                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                                <button class="btn-icon"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">WH-1000XM4 Wireless Headphones</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(348)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$349.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=400&h=400&fit=crop" alt="Smart Watch">
+                            <div class="product-overlay">
+                                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                                <button class="btn-icon"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Apple Watch Series 8</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                                <span>(412)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$399.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1588423771073-b8903fbb85b5?w=400&h=400&fit=crop" alt="AirPods">
+                            <div class="product-overlay">
+                                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                                <button class="btn-icon"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">AirPods Pro 2nd Generation</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(589)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$249.00</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1544117519-31a4b719223d?w=400&h=400&fit=crop" alt="iPad">
+                            <div class="product-overlay">
+                                <button class="btn-icon"><i class="fas fa-heart"></i></button>
+                                <button class="btn-icon"><i class="fas fa-eye"></i></button>
+                                <button class="btn-icon"><i class="fas fa-shopping-cart"></i></button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">iPad Pro 12.9" M2 Chip</h3>
+                            <div class="product-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <span>(567)</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="current-price">$1,299.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-column">
+                    <h3 class="footer-logo">Chuhan Enterprises</h3>
+                    <p class="footer-description">Your trusted destination for the latest electronics and gadgets. Quality products, competitive prices, and exceptional service.</p>
+                    <div class="footer-contact">
+                        <p><i class="fas fa-phone"></i> Customer Support: +1-202-555-0147</p>
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Electronic Street, Tech City, TC 12345</p>
+                        <p><i class="fas fa-envelope"></i> support@chuhanenterprises.com</p>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h4>Top Categories</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Smartphones</a></li>
+                        <li><a href="#">Laptops & Computers</a></li>
+                        <li><a href="#">Cameras & Photography</a></li>
+                        <li><a href="#">Audio & Headphones</a></li>
+                        <li><a href="#">Smart Watches</a></li>
+                        <li><a href="#">Gaming Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Shop</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Track Order</a></li>
+                        <li><a href="#">Customer Service</a></li>
+                        <li><a href="#">Returns & Refunds</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Customer Service</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Shipping Information</a></li>
+                        <li><a href="#">Payment Methods</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get special offers, free giveaways, and exclusive deals.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                    <div class="social-links-footer">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Chuhan Enterprises. All Rights Reserved. Designed with <i class="fas fa-heart"></i> for DevelopersHub Interns</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-discover"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
